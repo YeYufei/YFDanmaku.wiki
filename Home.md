@@ -6,7 +6,12 @@ Welcome to the YFDanmaku wiki!
 ## Project Logo
 
 ![My DanmakuLogo](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/meiyouDanmu.png).
+## Project Slogan
+
 ![My DanmakuLogo](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/dadanmu1.png).
+ 
+##
+
 
 ##
 
@@ -27,7 +32,7 @@ Welcome to the YFDanmaku wiki!
 
 >Share the noval and animation of [Oregairu](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=oregairu)
 
-![Yukino](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/25.png).![Hachiman](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/26.png).![Yui](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/22.png).
+![Yukino](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/25.png).![Hachiman](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/26.png).![Yui](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/22.png).![yise](https://github.com/YeYufei/YFDanmaku/blob/master/TotalProject/01.png).
  
 ##
 
