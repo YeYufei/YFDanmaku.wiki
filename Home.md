@@ -7,8 +7,8 @@
 <h2>
 <a id="user-content-project-logo" class="anchor" href="#project-logo" aria-hidden="true"><span class="octicon octicon-link"></span></a>Project Logo</h2>
 
-<span><img src="https://github.com/YeYufei/YFDanmaku/raw/master/TotalProject/meiyouDanmu.png" alt="My DanmakuLogo">.
-<img src="https://github.com/YeYufei/YFDanmaku/raw/master/TotalProject/dadanmu1.png" alt="My DanmakuLogo">.</span>
+<li><img src="https://github.com/YeYufei/YFDanmaku/raw/master/TotalProject/meiyouDanmu.png" alt="My DanmakuLogo">.
+<img src="https://github.com/YeYufei/YFDanmaku/raw/master/TotalProject/dadanmu1.png" alt="My DanmakuLogo">.</li>
 
 <h2>
 <a id="user-content-homepage" class="anchor" href="#homepage" aria-hidden="true"><span class="octicon octicon-link"></span></a>HomePage</h2>
@@ -45,7 +45,7 @@
 <p>The analyse of the content of the Danmaku still needs further reseach.</p>
 </blockquote>
 
-<span><img src="https://github.com/YeYufei/YFDanmaku/raw/master/TotalProject/LLleft.png" alt="face">.</span>
+<li><img src="https://github.com/YeYufei/YFDanmaku/raw/master/TotalProject/LLleft.png" alt="face">.</li>
 
 
 
